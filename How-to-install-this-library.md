@@ -1,5 +1,5 @@
-# How to use this library
-Since this library is complex to some people I'm explaining 2 ways to use this library
+# How to install this library
+Since this library is complex to some people I'm explaining 2 ways to install this library
 # Method 1
 1. First download and extract the repository into the project folder as shown below
 
