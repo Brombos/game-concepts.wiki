@@ -4,4 +4,5 @@
 # How to make a menu
 ## Code:
 ### Setup
-`MENUNAME = menupy.menu()`
+1. `MENUNAME = menupy.menu()`
+2. `MENUNAME.init()`
