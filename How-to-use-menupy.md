@@ -9,7 +9,14 @@
 ## Button class
 `EXAMPLEBUTTON = menupy.button()`
 ### Button Functions and Properties
+`EXAMPLEBUTTON.name = ""`
+The name of the button.
 
+`EXAMPLEBUTTON.bind = ""`
+A command it executes when you run a click.
+
+`EXAMPLEBUTTON.selected = False`
+A if the button is selected.
 
 ## Use button
 `menupy.use_button(BUTTON CLASS)`
@@ -26,5 +33,5 @@ Scrolls the button list selector up
 Scrolls the button list selector down
 * `EXAMPLEMENU.click()` 
 Executes the selected button's bound code
-* `EXAMPLEMENU.buttons = []
+* `EXAMPLEMENU.buttons = []`
 It is list of button variables
