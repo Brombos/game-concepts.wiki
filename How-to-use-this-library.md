@@ -24,6 +24,8 @@ MenuPy /**PROJECTFOLDER**/menupy.py
 
 Your code /**PROJECTFOLDER**/**YOURCODE**.py
 
+3. Then insert this code into the file you want to use  example `import menupy`
+
 ## Pros and Cons
 ### Pros:
 * Does not take a lot of space
