@@ -6,18 +6,25 @@
 2. `MENUNAME.init()`
 
 # Classes and Functions
+## Button class
+`EXAMPLEBUTTON = menupy.button()`
+### Button Functions and Properties
+
+
 ## Use button
 `menupy.use_button(BUTTON CLASS)`
 Executes the provided button's bound code
 
 ## Menu class
-`EXAMPLENAME = menupy.menu()`
-### Menu Functions
-* `EXAMPLENAME.init()`
+`EXAMPLEMENU = menupy.menu()`
+### Menu Functions and Properties
+* `EXAMPLEMENU.init()`
 Initializes the menu class (Use when the button list has been set otherwise it will output an error)
-* `EXAMPLENAME.moveselection_up()`
+* `EXAMPLEMENU.moveselection_up()`
 Scrolls the button list selector up
-* `EXAMPLENAME.moveselection_down()`
+* `EXAMPLEMENU.moveselection_down()`
 Scrolls the button list selector down
-* `EXAMPLENAME.click()` 
+* `EXAMPLEMENU.click()` 
 Executes the selected button's bound code
+* `EXAMPLEMENU.buttons = []
+It is list of button variables
